@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Travel Planner",
+  "description": "An intelligent agent that automatically generates a personalized, optimized travel itinerary using AI. Input your destination, budget, dates, and interests, and receive a detailed daily plan that maximizes your experience.",
+  "requestFramePermissions": []
+}
